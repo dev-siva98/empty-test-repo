@@ -1,0 +1,125 @@
+{
+  "files": {
+    ".env.example": "fabde632e8d34b1743a57fce46a89222c8f2cee30b5275d9968c106d9e587b31",
+    ".gitignore": "8b2034df961a28d3c19fc77a724993320cf8d91ba3e3498c58e09d49d7de03b0",
+    "README.md": "6fb9bd0456d47202837bfc7058e9bea353c602fb3c8e7683689dafce30bf3816",
+    "package.json": "1ee179079d40bb3c10c4f3ebf80d806963ca84586425f6f3ee9d9c8cae5d4ac4",
+    "purgecss.config.js": "68f50c43c2078934d6cee284489d9d15cfcb20205ea263659d1586c9808898fc",
+    "src/common/styles/theme-e3b0c442.css": "e848878288df076edda55ace98f2b17bad679943695a821a5763f8bf6a53b7e8",
+    "src/handlers/AboutLayoutDataHandler.ts": "21a45c9bfb00fd97f94daf721a64a9fbc747c134c42df0b8893cbfb9df0fb896",
+    "src/handlers/ContactLayoutDataHandler.ts": "deae57a2fe62c42250a12cb89ede8734160ecae5cca795e35e4f2140ac60171e",
+    "src/handlers/HomeLayoutDataHandler.ts": "f4ebbeaf09fc055a39c4510c518b7782a523f05d8082603f16abd0929bd254c6",
+    "src/layouts/AboutLayout.tsx": "a30d2629b92c120cb5580aa52895c6124e6a783cb716bc4c17298675be0688e6",
+    "src/layouts/ContactLayout.tsx": "8936514ae8b28cc48c2075cf2df21b3f59626d37db862db7b11d404fe12f4efe",
+    "src/layouts/HomeLayout.tsx": "de4089d5fa1d9a00c36153328828f1853c3daca2166e640e7b15d157a4a05e64",
+    "src/studio/components.ts": "46fa65aafce212fcbdebdb506c95b75cc637b7f6370d05577cbb3232f6f80d1c",
+    "src/studio/instances/AboutLayout.json": "1eb00fa1fbb65689373577018ccd5435af5af5c824b692d55f25cbe461250b7f",
+    "src/studio/instances/ContactLayout.json": "79c642844f6cd557b7988be4e9103f55b5c69970a989b5f7b7ad7d41808c7416",
+    "src/studio/instances/HomeLayout.json": "bd0a2d9e3dbf14f0572b77a6c748b56db61a0dd7503c297d0c1ce0a1ca300997",
+    "src/studio/runtime/element.tsx": "ae0f4e6302d58e541ff3b11f6237b1521e03cafedae09c90da70d62bd1769e33",
+    "src/studio/runtime/handlerContext.ts": "130f1c14325728bebcc063882f3031e5c29778db0ae35eee2d63c52e87ba3d21",
+    "src/studio/runtime/render.ts": "07f1e34a2147816476be2562e672cad717ef8a7a42bba458916e9f55b24bf2ac",
+    "src/studio/runtime/studioH.ts": "1c1f2e8c90b0ad184fa40937941083d702d7fc7f7c24a4f67ee8cdae3940aa52",
+    "src/studio/runtime/widgetData.ts": "6fd5987d948bdad459e58ed86954f27f98cb8cc0150985373439f4f891d2273c",
+    "src/studio/site.ts": "299e450e77b35aba0de179a6e41070877e42d4fceb16a1bb82690b802c9a8687",
+    "src/widgets/LiveAbout.tsx": "c3d8a3baeb5615e0988fe54e74bb82f0f060d1676914a65ec6faaefc98e97646",
+    "src/widgets/LiveContact.tsx": "b5c991b1902fa75a79b18a4d39c17c4c4c0b6701b3c183b512e11c11b764f045",
+    "src/widgets/LiveHero.tsx": "dfd88ff635e4eac7f545aaceeca55a5363f08934fe5e872c1eb3aa4d32eb53f7",
+    "streak.sitemap.json": "5fa36b7f7ef170b582ef3557a6194835df7c03038d4cb15a94cff7ec3c1c64b8",
+    "tsconfig.json": "5fed2b10fa472bd70f2167e4be98b2a64abde4cf8d2b2299c174b4f382be5629"
+  },
+  "generatorVersion": "1",
+  "pages": [
+    {
+      "layoutVersionId": "lv-0",
+      "pageId": "p-0",
+      "url": "/"
+    },
+    {
+      "layoutVersionId": "lv-1",
+      "pageId": "p-1",
+      "url": "/about"
+    },
+    {
+      "layoutVersionId": "lv-2",
+      "pageId": "p-2",
+      "url": "/contact"
+    }
+  ],
+  "schemaVersion": 1,
+  "sources": {
+    "src/handlers/AboutLayoutDataHandler.ts": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-1",
+      "versionId": "lv-1"
+    },
+    "src/handlers/ContactLayoutDataHandler.ts": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-2",
+      "versionId": "lv-2"
+    },
+    "src/handlers/HomeLayoutDataHandler.ts": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-0",
+      "versionId": "lv-0"
+    },
+    "src/layouts/AboutLayout.tsx": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-1",
+      "versionId": "lv-1"
+    },
+    "src/layouts/ContactLayout.tsx": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-2",
+      "versionId": "lv-2"
+    },
+    "src/layouts/HomeLayout.tsx": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-0",
+      "versionId": "lv-0"
+    },
+    "src/studio/instances/AboutLayout.json": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-1",
+      "versionId": "lv-1"
+    },
+    "src/studio/instances/ContactLayout.json": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-2",
+      "versionId": "lv-2"
+    },
+    "src/studio/instances/HomeLayout.json": {
+      "contentHash": "h",
+      "kind": "LAYOUT",
+      "layoutId": "l-0",
+      "versionId": "lv-0"
+    },
+    "src/widgets/LiveAbout.tsx": {
+      "contentHash": "",
+      "kind": "WIDGET",
+      "typeSlug": "live-about",
+      "versionId": "wv-live-about"
+    },
+    "src/widgets/LiveContact.tsx": {
+      "contentHash": "",
+      "kind": "WIDGET",
+      "typeSlug": "live-contact",
+      "versionId": "wv-live-contact"
+    },
+    "src/widgets/LiveHero.tsx": {
+      "contentHash": "",
+      "kind": "WIDGET",
+      "typeSlug": "live-hero",
+      "versionId": "wv-live-hero"
+    }
+  },
+  "streakSiteEnvId": "env-live"
+}

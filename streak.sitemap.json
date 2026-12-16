@@ -1,0 +1,54 @@
+[
+  {
+    "url": "/",
+    "renderConfig": {
+      "renderId": "render-0",
+      "metadata": {},
+      "dataHandler": "HomeLayoutDataHandler",
+      "rootLayout": "HomeLayout",
+      "widgets": [
+        {
+          "id": "i-0",
+          "type": "LiveHero"
+        }
+      ],
+      "version": "1.0.0"
+    }
+  },
+  {
+    "url": "/about",
+    "renderConfig": {
+      "renderId": "render-1",
+      "metadata": {},
+      "dataHandler": "AboutLayoutDataHandler",
+      "rootLayout": "AboutLayout",
+      "widgets": [
+        {
+          "id": "i-0",
+          "type": "LiveHero"
+        },
+        {
+          "id": "i-1",
+          "type": "LiveAbout"
+        }
+      ],
+      "version": "1.0.0"
+    }
+  },
+  {
+    "url": "/contact",
+    "renderConfig": {
+      "renderId": "render-2",
+      "metadata": {},
+      "dataHandler": "ContactLayoutDataHandler",
+      "rootLayout": "ContactLayout",
+      "widgets": [
+        {
+          "id": "i-0",
+          "type": "LiveContact"
+        }
+      ],
+      "version": "1.0.0"
+    }
+  }
+]

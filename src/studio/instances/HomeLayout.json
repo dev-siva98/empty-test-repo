@@ -1,0 +1,12 @@
+{
+  "defaultProps": {
+    "live-hero": {}
+  },
+  "widgets": [
+    {
+      "id": "i-0",
+      "typeSlug": "live-hero",
+      "props": {}
+    }
+  ]
+}

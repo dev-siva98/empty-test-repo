@@ -1,0 +1,12 @@
+{
+  "defaultProps": {
+    "live-contact": {}
+  },
+  "widgets": [
+    {
+      "id": "i-0",
+      "typeSlug": "live-contact",
+      "props": {}
+    }
+  ]
+}

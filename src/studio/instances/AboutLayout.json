@@ -1,0 +1,18 @@
+{
+  "defaultProps": {
+    "live-about": {},
+    "live-hero": {}
+  },
+  "widgets": [
+    {
+      "id": "i-0",
+      "typeSlug": "live-hero",
+      "props": {}
+    },
+    {
+      "id": "i-1",
+      "typeSlug": "live-about",
+      "props": {}
+    }
+  ]
+}
